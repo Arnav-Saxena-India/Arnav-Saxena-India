@@ -4,7 +4,6 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Arnav-Saxena-India&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
   <a href="https://linkedin.com/in/arnav-saxena-india"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
-  <a href="https://leetcode.com/u/arnav01-india"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=black" /></a>
   <a href="https://codeforces.com/profile/snorla"><img src="https://img.shields.io/badge/Codeforces-Specialist-1F8ACB?style=flat&logo=codeforces&logoColor=white" /></a>
   <a href="mailto:arnav01.pvt@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" /></a>
 </p>
@@ -46,7 +45,6 @@
 - 🌐 Full-stack & DevOps (100xDevs bootcamp)
 - 🤖 AI engineering — LLM apps, RAG, evals
 - 🏗️ System design
-- 💻 LeetCode patterns for OAs
 
 ---
 
