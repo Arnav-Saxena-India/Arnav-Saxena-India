@@ -13,7 +13,7 @@
 ## 🚀 About Me
 
 - 🎓 B.Tech CSE (AI/ML specialization), VIT Chennai — Class of 2028
-- ⚙️ Building **backend & systems** projects in C++ and Python
+- ⚙️ Building **backend, systems & AI agent** projects in TypeScript, Python and Go
 - 🌍 Contributing to **open source** — currently working on [Zowe Java SDK](https://github.com/zowe/zowe-client-java-sdk) (Open Mainframe Project)
 - 🧩 Competitive programmer — Codeforces Specialist (peak ~1432), CodeChef 2★, 500+ DSA problems solved
 - ☁️ AWS Certified Cloud Practitioner
@@ -25,12 +25,21 @@
 
 | Project | What it is | Stack | Status |
 |---|---|---|---|
-| **LSM Key Store** | LSM-tree key-value storage engine (LevelDB/RocksDB-style embedded library) — WAL, skiplist MemTable, SSTables, bloom filters, compaction, crash-injection tests | C++17, Docker | 🚧 In progress |
-| **Pixelgate** | Multi-tenant visual regression testing service with a GitHub App, RBAC auth, rate limiting and Redis caching | Python, FastAPI, Playwright, Redis | 🗓️ Up next |
+| **Agent Sandbox Manager** | Sandbox manager that puts the memory of AI agents to sleep while they wait on the model and wakes it when they need it, so one machine can run more agents | Go, Containers | 🧠 Design stage |
+| **10 Days, 10 Builds** | One standalone build per concept. [Day 1](https://github.com/Arnav-Saxena-India/10_day_10_builds--day-1): a seat-booking backend that took 5,000 buyers for 100 seats with zero double bookings. Also [Day 2](https://github.com/Arnav-Saxena-India/10_day_10_builds--day-2) and [Day 3](https://github.com/Arnav-Saxena-India/10_day_10_builds--day-3) | TypeScript, Bun, Express, PostgreSQL | 🚧 In progress |
 
 ---
 
 ## ✨ Featured Projects
+
+**[Twiggy Genie](https://github.com/Arnav-Saxena-India/twiggy-genie)** — AI food-ordering agent: ask for a dish in plain English or Hinglish and it finds it, shows the bill and waits for your yes. Runs on its own MCP server, with guardrails enforced in code and an eval suite. [Live demo](https://twiggy-genie-omega-eosin.vercel.app)
+`TypeScript` `Next.js` `Vercel AI SDK` `MCP` `Express` `Prisma` `PostgreSQL`
+
+**[ShiftTwin](https://github.com/prayag-1771/ShiftTwin)** — Team project: takes one lift from CCTV footage, replays it across a whole shift and searches thousands of workstation layouts for the smallest change that protects workers' backs.
+`TypeScript` `Python` `MediaPipe`
+
+**[CacheGuard](https://github.com/Arnav-Saxena-India/CacheGuard)** — Semantic cache for LLMs built from scratch, with coverage-aware eviction and defences against timing side-channel leaks.
+`Python` `LLMs` `RAG` `LSH`
 
 **[CP-COACH](https://github.com/Arnav-Saxena-India/CP-COACH)** — Browser extension that analyzes your Codeforces history and suggests a personalized practice strategy. Published on Microsoft Edge Add-ons.  
 `FastAPI` `SQLAlchemy` `PostgreSQL` `Groq API` `Codeforces API`
