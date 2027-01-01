@@ -88,12 +88,4 @@
 
 ---
 
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Arnav-Saxena-India/Arnav-Saxena-India/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
-</p>
-
----
-
 <p align="center"><i>I code before coffee ☕ and debug after coffee 😎</i></p>
